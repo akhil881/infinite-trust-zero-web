@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://akhil881.github.io/infinite-trust-zero-web/sitemap.xml
